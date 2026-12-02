@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1796068349426,
+ "fetchedAt": 1796183486726,
  "source": "ForexFactory calendar",
  "events": [
   {
@@ -135,7 +135,7 @@
    "currency": "CAD",
    "time": 1796391000000,
    "impact": "High",
-   "forecast": "20.3K",
+   "forecast": "19.2K",
    "previous": "-4.7K"
   },
   {
@@ -175,7 +175,7 @@
    "currency": "USD",
    "time": 1796396400000,
    "impact": "Medium",
-   "forecast": "53.1",
+   "forecast": "53.4",
    "previous": "51.0"
   },
   {
