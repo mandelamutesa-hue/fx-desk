@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1796675153889,
+ "fetchedAt": 1796757262436,
  "source": "ForexFactory calendar",
  "events": [
   {
@@ -47,6 +47,14 @@
    "currency": "EUR",
    "time": 1796713380000,
    "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Treasury Sec Bessent Speaks",
+   "currency": "USD",
+   "time": 1796740200000,
+   "impact": "Medium",
    "forecast": "",
    "previous": ""
   },
