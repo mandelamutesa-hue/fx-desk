@@ -1,230 +1,286 @@
 {
- "fetchedAt": 1797033791414,
+ "fetchedAt": 1797303840703,
  "source": "ForexFactory calendar",
  "events": [
   {
-   "title": "BOE Gov Bailey Speaks",
+   "title": "CPI m/m",
+   "currency": "CAD",
+   "time": 1797255000000,
+   "impact": "High",
+   "forecast": "-0.4%",
+   "previous": "0.2%"
+  },
+  {
+   "title": "Median CPI y/y",
+   "currency": "CAD",
+   "time": 1797255000000,
+   "impact": "High",
+   "forecast": "2.1%",
+   "previous": "2.0%"
+  },
+  {
+   "title": "Trimmed CPI y/y",
+   "currency": "CAD",
+   "time": 1797255000000,
+   "impact": "High",
+   "forecast": "1.9%",
+   "previous": "1.8%"
+  },
+  {
+   "title": "Unemployment Rate",
    "currency": "GBP",
-   "time": 1796634900000,
+   "time": 1797318000000,
+   "impact": "High",
+   "forecast": "4.6%",
+   "previous": "4.6%"
+  },
+  {
+   "title": "Average Earnings Index 3m/y",
+   "currency": "GBP",
+   "time": 1797318000000,
    "impact": "Medium",
-   "forecast": "",
-   "previous": ""
+   "forecast": "3.4%",
+   "previous": "3.6%"
   },
   {
-   "title": "ECB President-Designate Hernandez de Cos Speaks",
-   "currency": "EUR",
-   "time": 1796650200000,
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "Cash Rate",
-   "currency": "AUD",
-   "time": 1796700600000,
-   "impact": "High",
-   "forecast": "4.85%",
-   "previous": "4.85%"
-  },
-  {
-   "title": "RBA Rate Statement",
-   "currency": "AUD",
-   "time": 1796700600000,
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "RBA Press Conference",
-   "currency": "AUD",
-   "time": 1796704200000,
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "Italian Bank Holiday",
-   "currency": "EUR",
-   "time": 1796713380000,
-   "impact": "Holiday",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "Treasury Sec Bessent Speaks",
+   "title": "Core PPI m/m",
    "currency": "USD",
-   "time": 1796740200000,
-   "impact": "Medium",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "Official Cash Rate",
-   "currency": "NZD",
-   "time": 1796778000000,
-   "impact": "High",
-   "forecast": "3.00%",
-   "previous": "2.75%"
-  },
-  {
-   "title": "RBNZ Monetary Policy Statement",
-   "currency": "NZD",
-   "time": 1796778000000,
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "RBNZ Rate Statement",
-   "currency": "NZD",
-   "time": 1796778000000,
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "RBNZ Press Conference",
-   "currency": "NZD",
-   "time": 1796781600000,
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "ECB President Lagarde Speaks",
-   "currency": "EUR",
-   "time": 1796807400000,
-   "impact": "Medium",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "BOC Rate Statement",
-   "currency": "CAD",
-   "time": 1796827500000,
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "Overnight Rate",
-   "currency": "CAD",
-   "time": 1796827500000,
-   "impact": "High",
-   "forecast": "2.75%",
-   "previous": "2.50%"
-  },
-  {
-   "title": "BOC Press Conference",
-   "currency": "CAD",
-   "time": 1796830200000,
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "Federal Funds Rate",
-   "currency": "USD",
-   "time": 1796842800000,
-   "impact": "High",
-   "forecast": "4.25%",
-   "previous": "4.00%"
-  },
-  {
-   "title": "FOMC Economic Projections",
-   "currency": "USD",
-   "time": 1796842800000,
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "FOMC Statement",
-   "currency": "USD",
-   "time": 1796842800000,
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "FOMC Press Conference",
-   "currency": "USD",
-   "time": 1796844600000,
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "SNB Monetary Policy Assessment",
-   "currency": "CHF",
-   "time": 1796891400000,
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "SNB Policy Rate",
-   "currency": "CHF",
-   "time": 1796891400000,
-   "impact": "High",
-   "forecast": "0.00%",
-   "previous": "0.00%"
-  },
-  {
-   "title": "SNB Press Conference",
-   "currency": "CHF",
-   "time": 1796893200000,
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "Core CPI m/m",
-   "currency": "USD",
-   "time": 1796909400000,
+   "time": 1797341400000,
    "impact": "High",
    "forecast": "0.2%",
    "previous": "0.3%"
   },
   {
-   "title": "Core CPI y/y",
+   "title": "PPI m/m",
    "currency": "USD",
-   "time": 1796909400000,
-   "impact": "High",
-   "forecast": "2.9%",
-   "previous": "2.6%"
-  },
-  {
-   "title": "CPI m/m",
-   "currency": "USD",
-   "time": 1796909400000,
+   "time": 1797341400000,
    "impact": "High",
    "forecast": "-0.1%",
-   "previous": "0.4%"
+   "previous": "0.3%"
   },
   {
-   "title": "CPI y/y",
-   "currency": "USD",
-   "time": 1796909400000,
-   "impact": "High",
-   "forecast": "3.7%",
-   "previous": "3.7%"
-  },
-  {
-   "title": "GDP m/m",
-   "currency": "GBP",
-   "time": 1796972400000,
-   "impact": "High",
-   "forecast": "0.1%",
-   "previous": "0.2%"
-  },
-  {
-   "title": "FOMC Member Waller Speaks",
-   "currency": "USD",
-   "time": 1797015600000,
+   "title": "BOC Gov Macklem Speaks",
+   "currency": "CAD",
+   "time": 1797362400000,
    "impact": "Medium",
    "forecast": "",
    "previous": ""
+  },
+  {
+   "title": "CPI y/y",
+   "currency": "GBP",
+   "time": 1797404400000,
+   "impact": "High",
+   "forecast": "3.7%",
+   "previous": "3.6%"
+  },
+  {
+   "title": "French Flash Manufacturing PMI",
+   "currency": "EUR",
+   "time": 1797408900000,
+   "impact": "Medium",
+   "forecast": "47.9",
+   "previous": "47.9"
+  },
+  {
+   "title": "French Flash Services PMI",
+   "currency": "EUR",
+   "time": 1797408900000,
+   "impact": "Medium",
+   "forecast": "48.1",
+   "previous": "46.6"
+  },
+  {
+   "title": "German Flash Manufacturing PMI",
+   "currency": "EUR",
+   "time": 1797409800000,
+   "impact": "Medium",
+   "forecast": "54.8",
+   "previous": "55.0"
+  },
+  {
+   "title": "German Flash Services PMI",
+   "currency": "EUR",
+   "time": 1797409800000,
+   "impact": "Medium",
+   "forecast": "54.6",
+   "previous": "54.0"
+  },
+  {
+   "title": "Flash Manufacturing PMI",
+   "currency": "GBP",
+   "time": 1797413400000,
+   "impact": "Medium",
+   "forecast": "52.9",
+   "previous": "52.7"
+  },
+  {
+   "title": "Flash Services PMI",
+   "currency": "GBP",
+   "time": 1797413400000,
+   "impact": "Medium",
+   "forecast": "53.0",
+   "previous": "52.0"
+  },
+  {
+   "title": "Core Retail Sales m/m",
+   "currency": "USD",
+   "time": 1797427800000,
+   "impact": "High",
+   "forecast": "-0.1%",
+   "previous": "0.6%"
+  },
+  {
+   "title": "Retail Sales m/m",
+   "currency": "USD",
+   "time": 1797427800000,
+   "impact": "High",
+   "forecast": "0.0%",
+   "previous": "0.2%"
+  },
+  {
+   "title": "GDP q/q",
+   "currency": "NZD",
+   "time": 1797457500000,
+   "impact": "High",
+   "forecast": "0.5%",
+   "previous": "0.2%"
+  },
+  {
+   "title": "Employment Change",
+   "currency": "AUD",
+   "time": 1797467400000,
+   "impact": "High",
+   "forecast": "23.0K",
+   "previous": "-43.5K"
+  },
+  {
+   "title": "Unemployment Rate",
+   "currency": "AUD",
+   "time": 1797467400000,
+   "impact": "High",
+   "forecast": "4.9%",
+   "previous": "4.9%"
+  },
+  {
+   "title": "EU Economic Summit",
+   "currency": "EUR",
+   "time": 1797506100000,
+   "impact": "Medium",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Monetary Policy Summary",
+   "currency": "GBP",
+   "time": 1797508800000,
+   "impact": "High",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "MPC Official Bank Rate Votes",
+   "currency": "GBP",
+   "time": 1797508800000,
+   "impact": "High",
+   "forecast": "5-0-4",
+   "previous": "9-0-0"
+  },
+  {
+   "title": "Official Bank Rate",
+   "currency": "GBP",
+   "time": 1797508800000,
+   "impact": "High",
+   "forecast": "4.25%",
+   "previous": "4.00%"
+  },
+  {
+   "title": "Main Refinancing Rate",
+   "currency": "EUR",
+   "time": 1797513300000,
+   "impact": "High",
+   "forecast": "2.90%",
+   "previous": "2.65%"
+  },
+  {
+   "title": "Monetary Policy Statement",
+   "currency": "EUR",
+   "time": 1797513300000,
+   "impact": "High",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Philly Fed Manufacturing Index",
+   "currency": "USD",
+   "time": 1797514200000,
+   "impact": "Medium",
+   "forecast": "12.3",
+   "previous": "6.3"
+  },
+  {
+   "title": "ECB Press Conference",
+   "currency": "EUR",
+   "time": 1797515100000,
+   "impact": "High",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "BOJ Policy Rate",
+   "currency": "JPY",
+   "time": 1797564600000,
+   "impact": "High",
+   "forecast": "<1.50%",
+   "previous": "<1.25%"
+  },
+  {
+   "title": "Monetary Policy Statement",
+   "currency": "JPY",
+   "time": 1797564600000,
+   "impact": "High",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "BOJ Press Conference",
+   "currency": "JPY",
+   "time": 1797575400000,
+   "impact": "High",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Retail Sales m/m",
+   "currency": "GBP",
+   "time": 1797577200000,
+   "impact": "Medium",
+   "forecast": "-0.3%",
+   "previous": "0.7%"
+  },
+  {
+   "title": "EU Economic Summit",
+   "currency": "EUR",
+   "time": 1797592500000,
+   "impact": "Medium",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Revised UoM Consumer Sentiment",
+   "currency": "USD",
+   "time": 1797606000000,
+   "impact": "Medium",
+   "forecast": "55.8",
+   "previous": "55.7"
+  },
+  {
+   "title": "Revised UoM Inflation Expectations",
+   "currency": "USD",
+   "time": 1797606000000,
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "3.5%"
   }
  ]
 }
