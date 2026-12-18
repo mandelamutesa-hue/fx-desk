@@ -1,5 +1,5 @@
 {
- "fetchedAt": 1797515729963,
+ "fetchedAt": 1797600769761,
  "source": "ForexFactory calendar",
  "events": [
   {
@@ -229,7 +229,7 @@
   {
    "title": "BOJ Policy Rate",
    "currency": "JPY",
-   "time": 1797564600000,
+   "time": 1797562380000,
    "impact": "High",
    "forecast": "<1.50%",
    "previous": "<1.25%"
@@ -237,7 +237,7 @@
   {
    "title": "Monetary Policy Statement",
    "currency": "JPY",
-   "time": 1797564600000,
+   "time": 1797562380000,
    "impact": "High",
    "forecast": "",
    "previous": ""
