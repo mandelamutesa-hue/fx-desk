@@ -1,286 +1,142 @@
 {
- "fetchedAt": 1797600769761,
+ "fetchedAt": 1797870608979,
  "source": "ForexFactory calendar",
  "events": [
   {
-   "title": "CPI m/m",
-   "currency": "CAD",
-   "time": 1797255000000,
-   "impact": "High",
-   "forecast": "-0.4%",
-   "previous": "0.2%"
-  },
-  {
-   "title": "Median CPI y/y",
-   "currency": "CAD",
-   "time": 1797255000000,
-   "impact": "High",
-   "forecast": "2.1%",
-   "previous": "2.0%"
-  },
-  {
-   "title": "Trimmed CPI y/y",
-   "currency": "CAD",
-   "time": 1797255000000,
-   "impact": "High",
-   "forecast": "1.9%",
-   "previous": "1.8%"
-  },
-  {
-   "title": "Unemployment Rate",
-   "currency": "GBP",
-   "time": 1797318000000,
-   "impact": "High",
-   "forecast": "4.6%",
-   "previous": "4.6%"
-  },
-  {
-   "title": "Average Earnings Index 3m/y",
-   "currency": "GBP",
-   "time": 1797318000000,
-   "impact": "Medium",
-   "forecast": "3.4%",
-   "previous": "3.6%"
-  },
-  {
-   "title": "Core PPI m/m",
+   "title": "CB Consumer Confidence",
    "currency": "USD",
-   "time": 1797341400000,
+   "time": 1797951600000,
+   "impact": "Medium",
+   "forecast": "101.6",
+   "previous": "103.3"
+  },
+  {
+   "title": "GDP m/m",
+   "currency": "CAD",
+   "time": 1798032600000,
+   "impact": "High",
+   "forecast": "0.2%",
+   "previous": "-0.3%"
+  },
+  {
+   "title": "Core PCE Price Index m/m",
+   "currency": "USD",
+   "time": 1798032600000,
    "impact": "High",
    "forecast": "0.2%",
    "previous": "0.3%"
   },
   {
-   "title": "PPI m/m",
+   "title": "Final GDP q/q",
    "currency": "USD",
-   "time": 1797341400000,
+   "time": 1798032600000,
    "impact": "High",
-   "forecast": "-0.1%",
-   "previous": "0.3%"
+   "forecast": "4.3%",
+   "previous": "4.3%"
   },
   {
-   "title": "BOC Gov Macklem Speaks",
-   "currency": "CAD",
-   "time": 1797362400000,
+   "title": "Final GDP Price Index q/q",
+   "currency": "USD",
+   "time": 1798032600000,
    "impact": "Medium",
+   "forecast": "1.9%",
+   "previous": "1.9%"
+  },
+  {
+   "title": "BOJ Gov Ueda Speaks",
+   "currency": "JPY",
+   "time": 1798074300000,
+   "impact": "High",
    "forecast": "",
    "previous": ""
   },
   {
-   "title": "CPI y/y",
-   "currency": "GBP",
-   "time": 1797404400000,
-   "impact": "High",
-   "forecast": "3.7%",
-   "previous": "3.6%"
-  },
-  {
-   "title": "French Flash Manufacturing PMI",
+   "title": "German Bank Holiday",
    "currency": "EUR",
-   "time": 1797408900000,
-   "impact": "Medium",
-   "forecast": "47.9",
-   "previous": "47.9"
+   "time": 1798095720000,
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
   },
   {
-   "title": "French Flash Services PMI",
-   "currency": "EUR",
-   "time": 1797408900000,
-   "impact": "Medium",
-   "forecast": "48.1",
-   "previous": "46.6"
-  },
-  {
-   "title": "German Flash Manufacturing PMI",
-   "currency": "EUR",
-   "time": 1797409800000,
-   "impact": "Medium",
-   "forecast": "54.8",
-   "previous": "55.0"
-  },
-  {
-   "title": "German Flash Services PMI",
-   "currency": "EUR",
-   "time": 1797409800000,
-   "impact": "Medium",
-   "forecast": "54.6",
-   "previous": "54.0"
-  },
-  {
-   "title": "Flash Manufacturing PMI",
-   "currency": "GBP",
-   "time": 1797413400000,
-   "impact": "Medium",
-   "forecast": "52.9",
-   "previous": "52.7"
-  },
-  {
-   "title": "Flash Services PMI",
-   "currency": "GBP",
-   "time": 1797413400000,
-   "impact": "Medium",
-   "forecast": "53.0",
-   "previous": "52.0"
-  },
-  {
-   "title": "Core Retail Sales m/m",
-   "currency": "USD",
-   "time": 1797427800000,
-   "impact": "High",
-   "forecast": "-0.1%",
-   "previous": "0.6%"
-  },
-  {
-   "title": "Retail Sales m/m",
-   "currency": "USD",
-   "time": 1797427800000,
-   "impact": "High",
-   "forecast": "0.0%",
-   "previous": "0.2%"
-  },
-  {
-   "title": "GDP q/q",
+   "title": "Bank Holiday",
    "currency": "NZD",
-   "time": 1797457500000,
-   "impact": "High",
-   "forecast": "0.5%",
-   "previous": "0.2%"
+   "time": 1798142400000,
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
   },
   {
-   "title": "Employment Change",
+   "title": "Bank Holiday",
    "currency": "AUD",
-   "time": 1797467400000,
-   "impact": "High",
-   "forecast": "21.5K",
-   "previous": "-43.5K"
-  },
-  {
-   "title": "Unemployment Rate",
-   "currency": "AUD",
-   "time": 1797467400000,
-   "impact": "High",
-   "forecast": "4.9%",
-   "previous": "4.9%"
-  },
-  {
-   "title": "EU Economic Summit",
-   "currency": "EUR",
-   "time": 1797506100000,
-   "impact": "Medium",
+   "time": 1798146000000,
+   "impact": "Holiday",
    "forecast": "",
    "previous": ""
   },
   {
-   "title": "Monetary Policy Summary",
-   "currency": "GBP",
-   "time": 1797508800000,
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "MPC Official Bank Rate Votes",
-   "currency": "GBP",
-   "time": 1797508800000,
-   "impact": "High",
-   "forecast": "5-0-4",
-   "previous": "9-0-0"
-  },
-  {
-   "title": "Official Bank Rate",
-   "currency": "GBP",
-   "time": 1797508800000,
-   "impact": "High",
-   "forecast": "4.25%",
-   "previous": "4.00%"
-  },
-  {
-   "title": "Main Refinancing Rate",
-   "currency": "EUR",
-   "time": 1797513300000,
-   "impact": "High",
-   "forecast": "2.90%",
-   "previous": "2.65%"
-  },
-  {
-   "title": "Monetary Policy Statement",
-   "currency": "EUR",
-   "time": 1797513300000,
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "Philly Fed Manufacturing Index",
-   "currency": "USD",
-   "time": 1797514200000,
-   "impact": "Medium",
-   "forecast": "12.3",
-   "previous": "6.3"
-  },
-  {
-   "title": "ECB Press Conference",
-   "currency": "EUR",
-   "time": 1797515100000,
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "BOJ Policy Rate",
+   "title": "Tokyo Core CPI y/y",
    "currency": "JPY",
-   "time": 1797562380000,
-   "impact": "High",
-   "forecast": "<1.50%",
-   "previous": "<1.25%"
-  },
-  {
-   "title": "Monetary Policy Statement",
-   "currency": "JPY",
-   "time": 1797562380000,
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "BOJ Press Conference",
-   "currency": "JPY",
-   "time": 1797575400000,
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "Retail Sales m/m",
-   "currency": "GBP",
-   "time": 1797577200000,
+   "time": 1798155000000,
    "impact": "Medium",
-   "forecast": "-0.3%",
-   "previous": "0.7%"
+   "forecast": "3.2%",
+   "previous": "2.9%"
   },
   {
-   "title": "EU Economic Summit",
+   "title": "Bank Holiday",
+   "currency": "CHF",
+   "time": 1798182000000,
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "French Bank Holiday",
    "currency": "EUR",
-   "time": 1797592500000,
-   "impact": "Medium",
+   "time": 1798182060000,
+   "impact": "Holiday",
    "forecast": "",
    "previous": ""
   },
   {
-   "title": "Revised UoM Consumer Sentiment",
-   "currency": "USD",
-   "time": 1797606000000,
-   "impact": "Medium",
-   "forecast": "55.8",
-   "previous": "55.7"
+   "title": "German Bank Holiday",
+   "currency": "EUR",
+   "time": 1798182120000,
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
   },
   {
-   "title": "Revised UoM Inflation Expectations",
-   "currency": "USD",
-   "time": 1797606000000,
-   "impact": "Medium",
+   "title": "Italian Bank Holiday",
+   "currency": "EUR",
+   "time": 1798182180000,
+   "impact": "Holiday",
    "forecast": "",
-   "previous": "3.5%"
+   "previous": ""
+  },
+  {
+   "title": "Bank Holiday",
+   "currency": "GBP",
+   "time": 1798185600000,
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Bank Holiday",
+   "currency": "CAD",
+   "time": 1798203600000,
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Bank Holiday",
+   "currency": "USD",
+   "time": 1798203600000,
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
   }
  ]
 }
