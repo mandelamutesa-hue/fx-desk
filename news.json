@@ -1,67 +1,11 @@
 {
- "fetchedAt": 1798208864561,
+ "fetchedAt": 1798478752392,
  "source": "ForexFactory calendar",
  "events": [
   {
-   "title": "CB Consumer Confidence",
-   "currency": "USD",
-   "time": 1797951600000,
-   "impact": "Medium",
-   "forecast": "101.6",
-   "previous": "103.3"
-  },
-  {
-   "title": "GDP m/m",
-   "currency": "CAD",
-   "time": 1798032600000,
-   "impact": "High",
-   "forecast": "0.2%",
-   "previous": "-0.3%"
-  },
-  {
-   "title": "Core PCE Price Index m/m",
-   "currency": "USD",
-   "time": 1798032600000,
-   "impact": "High",
-   "forecast": "0.2%",
-   "previous": "0.3%"
-  },
-  {
-   "title": "Final GDP q/q",
-   "currency": "USD",
-   "time": 1798032600000,
-   "impact": "High",
-   "forecast": "4.3%",
-   "previous": "4.3%"
-  },
-  {
-   "title": "Final GDP Price Index q/q",
-   "currency": "USD",
-   "time": 1798032600000,
-   "impact": "Medium",
-   "forecast": "1.9%",
-   "previous": "1.9%"
-  },
-  {
-   "title": "BOJ Gov Ueda Speaks",
-   "currency": "JPY",
-   "time": 1798083840000,
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "German Bank Holiday",
-   "currency": "EUR",
-   "time": 1798095720000,
-   "impact": "Holiday",
-   "forecast": "",
-   "previous": ""
-  },
-  {
    "title": "Bank Holiday",
    "currency": "NZD",
-   "time": 1798142400000,
+   "time": 1798401600000,
    "impact": "Holiday",
    "forecast": "",
    "previous": ""
@@ -69,47 +13,7 @@
   {
    "title": "Bank Holiday",
    "currency": "AUD",
-   "time": 1798146000000,
-   "impact": "Holiday",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "Tokyo Core CPI y/y",
-   "currency": "JPY",
-   "time": 1798155000000,
-   "impact": "Medium",
-   "forecast": "3.2%",
-   "previous": "2.9%"
-  },
-  {
-   "title": "Bank Holiday",
-   "currency": "CHF",
-   "time": 1798182000000,
-   "impact": "Holiday",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "French Bank Holiday",
-   "currency": "EUR",
-   "time": 1798182060000,
-   "impact": "Holiday",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "German Bank Holiday",
-   "currency": "EUR",
-   "time": 1798182120000,
-   "impact": "Holiday",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "Italian Bank Holiday",
-   "currency": "EUR",
-   "time": 1798182180000,
+   "time": 1798405200000,
    "impact": "Holiday",
    "forecast": "",
    "previous": ""
@@ -117,7 +21,7 @@
   {
    "title": "Bank Holiday",
    "currency": "GBP",
-   "time": 1798185600000,
+   "time": 1798444800000,
    "impact": "Holiday",
    "forecast": "",
    "previous": ""
@@ -125,7 +29,111 @@
   {
    "title": "Bank Holiday",
    "currency": "CAD",
-   "time": 1798203600000,
+   "time": 1798462800000,
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "President Trump Speaks",
+   "currency": "USD",
+   "time": 1798468200000,
+   "impact": "Medium",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "FOMC Meeting Minutes",
+   "currency": "USD",
+   "time": 1798657200000,
+   "impact": "High",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Bank Holiday",
+   "currency": "JPY",
+   "time": 1798675200000,
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "German Bank Holiday",
+   "currency": "EUR",
+   "time": 1798700520000,
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Bank Holiday",
+   "currency": "NZD",
+   "time": 1798747200000,
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Bank Holiday",
+   "currency": "AUD",
+   "time": 1798750800000,
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Bank Holiday",
+   "currency": "JPY",
+   "time": 1798761600000,
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Bank Holiday",
+   "currency": "CHF",
+   "time": 1798786800000,
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "French Bank Holiday",
+   "currency": "EUR",
+   "time": 1798786860000,
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "German Bank Holiday",
+   "currency": "EUR",
+   "time": 1798786920000,
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Italian Bank Holiday",
+   "currency": "EUR",
+   "time": 1798786980000,
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Bank Holiday",
+   "currency": "GBP",
+   "time": 1798790400000,
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Bank Holiday",
+   "currency": "CAD",
+   "time": 1798808400000,
    "impact": "Holiday",
    "forecast": "",
    "previous": ""
@@ -133,7 +141,7 @@
   {
    "title": "Bank Holiday",
    "currency": "USD",
-   "time": 1798203600000,
+   "time": 1798808400000,
    "impact": "Holiday",
    "forecast": "",
    "previous": ""
